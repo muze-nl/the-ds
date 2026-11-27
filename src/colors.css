@@ -63,7 +63,7 @@
     --ds-light-color-background: var(--ds-white);
 
     --ds-dark-color: var(--ds-white);
-    --ds-dark-color-background: var(--ds-grey-high);
+    --ds-dark-color-background: var(--ds-grey-90);
   }
   
   :root,
